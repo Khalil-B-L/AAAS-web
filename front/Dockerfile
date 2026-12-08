@@ -5,7 +5,7 @@
 
 # ---------- Étape 1 : compilation ----------
 # Tag précis (version de Node + version d'Alpine) : un build d'aujourd'hui et de dans six mois utilisent la même image.
-FROM node:24.22.3-alpine3.24 AS build
+FROM node:24.23.0-alpine3.24 AS build
 WORKDIR /app
 
 # Fichiers de dépendances d'abord : tant qu'ils ne changent pas, la couche « npm ci » vient du cache
